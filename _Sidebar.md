@@ -1,9 +1,9 @@
-* Datasets
-* Models
+* [Datasets](./Datasets)
+* [Models](./Models)
   * U-Net
   * U-Net++
-  * PAN
+  * MA-Net
   * FPN
   * DeepLabv3
   * Linknet
-* Service
+* [Service](./Service)
