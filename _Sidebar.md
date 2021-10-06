@@ -4,6 +4,6 @@
   * U-Net++
   * MA-Net
   * FPN
-  * DeepLabv3
+  * [DeepLabv3](./DeepLabv3)
   * Linknet
 * [Service](./Service)
