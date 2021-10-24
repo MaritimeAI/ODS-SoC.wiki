@@ -1,7 +1,7 @@
 * [Datasets](./Datasets)
 * [Models](./Models)
   * [U-Net](./U-Net)
-  * U-Net++
+  * [U-Net++](./U-Net-PlusPlus)
   * MA-Net
   * FPN
   * [DeepLabv3](./DeepLabv3)
