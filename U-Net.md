@@ -34,7 +34,7 @@ ONNX models converted to OpenVINO models with _OpenVINO Model Optimizer_. Model 
 
 ### Comparison
 
-Table of main inference characteristics: speed, precision, size:
+Difference of converted models (both ONNX and OpenVINO) are compared against source PyTorch models. Difference is a loss of precision because of conversion. Table of main inference characteristics: speed, precision, size:
 
 | Model | Speed | IoU | Difference | Size |
 |---|---|---|---|---|
