@@ -4,7 +4,7 @@ MaritimeAI joined [Open Data Science](https://ods.ai) (ODS) community [Summer of
 
 ## Details
 
-This project started as Summer of Code event, but has advanced beyond. It's all about computer vision from collecting data to deployment.
+This project started as Summer of Code event. It's all about computer vision from collecting data to deployment.
 
 ## Data
 
