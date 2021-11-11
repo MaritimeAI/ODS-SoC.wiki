@@ -10,8 +10,8 @@ Set of images is derived from ESA Sentinels for 2019-2020 ice season for Pechora
 
 ### Binary
 
-This is initial dataset which purpose is to learn how to set up deep learning experiments.
+This is the initial dataset that was used to learn how to set up deep learning experiments, fine-tune model optimization.
 
 ### Multiclass
 
-This is the target dataset that should be used to train models for the service.
+This is the target dataset that should be used to train final models for the service.
