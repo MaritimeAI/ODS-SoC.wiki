@@ -36,23 +36,23 @@ ONNX models converted to OpenVINO models with _OpenVINO Model Optimizer_. Model 
 
 Difference of converted models (both ONNX and OpenVINO) are compared against source PyTorch models. Difference is a loss of precision because of conversion. Table of main inference characteristics: speed, precision, size:
 
-| Model | Speed | IoU | Difference | Size |
-|---|---|---|---|---|
-| PyTorch (source model) | - | 1.0 | 0.0 | - |
-| ONNX (ONNX Runtime) | - | - | - | - |
-| ONNX (OpenVINO IE) | - | - | - | - |
-| OpenVINO (default\*) | - | - | - | - |
-| OpenVINO (FP16) | - | - | - | - |
-| OpenVINO (concat) | - | - | - | - |
-| OpenVINO (concat, FP16) | - | - | - | - |
-| OpenVINO (nofuse) | - | - | - | - |
-| OpenVINO (nofuse, FP16) | - | - | - | - |
-| OpenVINO (nogfuse) | - | - | - | - |
-| OpenVINO (nogfuse, FP16) | - | - | - | - |
-| OpenVINO (noresnet) | - | - | - | - |
-| OpenVINO (noresnet, FP16) | - | - | - | - |
-| OpenVINO (nofuse, nogfuse, noresnet) | - | - | - | - |
-| OpenVINO (nofuse, nogfuse, noresnet, FP16) | - | - | - | - |
+| Model | Speed | Std | IoU | Difference | Size |
+|---|---|---|---|---|---|
+| PyTorch (source model) | - | - | 1.0 | 0 | - |
+| ONNX (ONNX Runtime) | 2.512 | 0.093 | - | - | - |
+| ONNX (OpenVINO IE) | 2.216 | 0.108 | - | - | - |
+| OpenVINO (default\*) | 2.012 | 0.026 | - | - | - |
+| OpenVINO (FP16) | 2.161 | 0.021 | - | - | - |
+| OpenVINO (concat) | 1.996 | 0.021 | - | - | - |
+| OpenVINO (concat, FP16) | 2.252 | 0.03 | - | - | - |
+| OpenVINO (nofuse) | 2.000 | 0.017 | - | - | - |
+| OpenVINO (nofuse, FP16) | 1.964 | 0.051 | - | - | - |
+| OpenVINO (nogfuse) | 2.072 | 0.055 | - | - | - |
+| OpenVINO (nogfuse, FP16) | 2.014 | 0.059 | - | - | - |
+| OpenVINO (noresnet) | 1.986 | 0.061 | - | - | - |
+| OpenVINO (noresnet, FP16) | 2.266 | 0.301 | - | - | - |
+| OpenVINO (nofuse, nogfuse, noresnet) | 2.248 | 0.051 | - | - | - |
+| OpenVINO (nofuse, nogfuse, noresnet, FP16) | 2.271 | 0.037 | - | - | - |
 
 \* OpenVINO model with default optimization options.
 
@@ -62,4 +62,4 @@ Options for optimized OpenVINO models:
 * concat (`--enable_concat_optimization`);
 * nofuse (`--disable_fusing`);
 * nogfuse (`--disable_gfusing`);
-* noresnet (`--disable_gfusing`).
+* noresnet (`--disable_resnet_optimization`).
