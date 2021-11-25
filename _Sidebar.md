@@ -2,8 +2,9 @@
 * [Models](./Models)
   * [U-Net](./U-Net)
   * [U-Net++](./U-Net-PlusPlus)
-  * MA-Net
-  * FPN
+  * [MA-Net](./MA-Net)
+  * [FPN](./FPN)
   * [DeepLabv3](./DeepLabv3)
-  * Linknet
+  * [Linknet](./Linknet)
+  * [PAN](./PAN)
 * [Service](./Service)
